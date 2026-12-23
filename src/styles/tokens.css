@@ -1,0 +1,39 @@
+:root {
+  /* Achromatic Studio Surfaces */
+  --bg-canvas: #09090b;
+  --bg-surface: #111114;
+  --bg-elevated: #18181c;
+
+  /* Architectural Hairline Rules */
+  --rule-subtle: rgba(232, 236, 239, 0.1);
+  --rule-strong: rgba(232, 236, 239, 0.24);
+
+  /* Ink Hierarchy */
+  --text-primary: #f4f4f2;
+  --text-secondary: #9a9ca2;
+  --text-muted: #5c5e66;
+
+  /* Restrained Signal Accent (used surgically) */
+  --accent-vermilion: #e04f33;
+  --accent-vermilion-muted: rgba(224, 79, 51, 0.16);
+
+  /* Fluid Editorial Scale */
+  --text-hero: clamp(3rem, 7.6vw, 6.75rem);
+  --text-section: clamp(2.125rem, 4.2vw, 3.75rem);
+  --text-subhead: clamp(1.25rem, 2vw, 1.625rem);
+  --text-body-lg: clamp(1rem, 1.1vw, 1.125rem);
+
+  /* Structural Layout */
+  --container-max: 82rem; /* 1312px */
+  --section-py: clamp(4.75rem, 8.5vw, 8rem);
+  --radius-sharp: 2px;
+  --radius-subtle: 4px;
+
+  /* Architectural Depth */
+  --shadow-plane: 0 24px 60px -24px rgba(0, 0, 0, 0.85);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-base: 260ms;
+  --duration-reveal: 650ms;
+}
