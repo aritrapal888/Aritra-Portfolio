@@ -379,13 +379,43 @@ export const PROJECTS: Project[] = [
     contributionSummary:
       "Confirmed (partial): Backend and API-related work; exact endpoints and full implementation scope awaiting confirmation.",
     media: {
-      images: createPlaceholderSlots("karigar", "KARIGAR", [
-        "Artisan Marketplace Storefront",
-        "Seller Verification Center",
-        "Product Publishing Workflow",
-        "Craft Evidence & Inspection",
-        "Multilingual Buyer Experience",
-      ]),
+      images: [
+        {
+          id: "karigar-img-1",
+          src: "/images/projects/karigar/karigar-storefront-en.jpg",
+          alt: "KARIGAR — Storefront hero page with pottery-wheel background, Explore Craft Clusters CTA, and listing counts",
+          label: "Artisan Marketplace Storefront",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/karigar 2-BbLuZf99.jpg",
+        },
+        {
+          id: "karigar-img-2",
+          src: "/images/projects/karigar/karigar-artisan-dashboard.jpg",
+          alt: "KARIGAR — Artisan Portal Dashboard showing product, order, and earnings metrics, Recent Orders table, and Trust Score Breakdown",
+          label: "Artisan Portal Dashboard",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/karigar 5-D6SZKdsb.jpg",
+        },
+        {
+          id: "karigar-img-3",
+          src: "/images/projects/karigar/karigar-product-detail.jpg",
+          alt: "KARIGAR — Product detail page for Jaipuri Lac Bangles showing trust evidence score, pricing breakdown, and escrow notice",
+          label: "Product Detail & Trust Evidence Score",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/karigar 6-BXHn4bt_.jpg",
+        },
+        {
+          id: "karigar-img-4",
+          src: "/images/projects/karigar/karigar-media-authenticity.jpg",
+          alt: "KARIGAR — Dark-themed Media Authenticity Check screen displaying product photos and videos with detector AI-generation scores",
+          label: "Media Authenticity Check",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/karigar 7-CKw1_Gdm.jpg",
+        },
+        {
+          id: "karigar-img-5",
+          src: "/images/projects/karigar/karigar-ai-evidence.jpg",
+          alt: "KARIGAR — Dark-themed AI Evidence Analysis screen displaying overall score and six evidence category sub-scores",
+          label: "AI Evidence Analysis",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/karigar 8-2GIvj7cr.jpg",
+        },
+      ],
     },
   },
   {
