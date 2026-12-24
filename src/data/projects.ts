@@ -127,13 +127,43 @@ export const PROJECTS: Project[] = [
     contributionSummary:
       "Awaiting confirmation — individual module ownership is not separated in the repository.",
     media: {
-      images: createPlaceholderSlots("aero-atlas", "Aero Atlas", [
-        "3D Mars Globe & Jezero Entry",
-        "Terrain Elevation & Slope Layers",
-        "Oxygen-Aware A* EVA Planner",
-        "First-Person Helmet View",
-        "MEDA Weather & EVA Journal",
-      ]),
+      images: [
+        {
+          id: "aero-atlas-img-1",
+          src: "/images/projects/aero-atlas/aero-atlas-mars-topography.png",
+          alt: "Aero Atlas — Global 3D Mars view with blue topography elevation layer, Jezero Crater selected, landing sites list, and orbital data layers",
+          label: "3D Mars Globe & Topography Layer",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/AeroAtlas 1 (2)-DPcgcen9.png",
+        },
+        {
+          id: "aero-atlas-img-2",
+          src: "/images/projects/aero-atlas/aero-atlas-crater-survey.png",
+          alt: "Aero Atlas — Jezero Crater perspective view with visible MRO CTX mosaic, Perseverance traverse path, crater survey specs, and Marswalk Zone entry",
+          label: "Jezero Crater Survey & Traverse",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/AeroAtlas 1 (11)-L9ivzEFL.png",
+        },
+        {
+          id: "aero-atlas-img-3",
+          src: "/images/projects/aero-atlas/aero-atlas-slope-hazard.png",
+          alt: "Aero Atlas — 3D isometric Jezero Crater terrain block with color-coded slope walking hazard overlay and Perseverance traverse path",
+          label: "Slope Hazard Terrain Layer",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/AeroAtlas 1 (12)-Binw0rwX.png",
+        },
+        {
+          id: "aero-atlas-img-4",
+          src: "/images/projects/aero-atlas/aero-atlas-marswalk-planner.png",
+          alt: "Aero Atlas — 3D isometric Marswalk Zone terrain slab with Grand Tour route planner, waypoints, HiRISE mosaic, and Sun & Terrain controls",
+          label: "Marswalk Zone Route Planner",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/AeroAtlas 1 (10)-CH7v1LPq.png",
+        },
+        {
+          id: "aero-atlas-img-5",
+          src: "/images/projects/aero-atlas/aero-atlas-helmet-view.png",
+          alt: "Aero Atlas — First-person EVA helmet view showing traverse path toward Seitah and Octavia E. Butler Landing, suit O2 telemetry, and nav HUD",
+          label: "First-Person EVA Helmet View",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/AeroAtlas 1 (6)-DvMG1WEx.png",
+        },
+      ],
       demoVideoLabel: "Aero Atlas Surface Simulation Demo",
       demoVideoNote: "Demo video awaiting supply",
     },
