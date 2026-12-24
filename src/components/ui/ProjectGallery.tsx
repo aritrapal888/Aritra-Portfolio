@@ -8,6 +8,8 @@ interface ProjectGalleryProps {
   images: ProjectImageSlot[];
   demoVideoLabel?: string;
   demoVideoNote?: string;
+  /** Opt-in portrait 9:16 framing (used exclusively for Maitri mobile screenshots). */
+  portraitMode?: boolean;
 }
 
 const GRID_LAYOUTS: Record<number, string> = {
@@ -31,6 +33,7 @@ export function ProjectGallery({
   images,
   demoVideoLabel,
   demoVideoNote,
+  portraitMode = false,
 }: ProjectGalleryProps) {
   const cappedSlots = images.slice(0, MAX_PROJECT_IMAGES);
   const suppliedImages = cappedSlots.filter((slot) => Boolean(slot.src));
@@ -87,18 +90,37 @@ export function ProjectGallery({
         </div>
 
         {leadImage ? (
-          <figure className="overflow-hidden rounded-[var(--radius-sharp)] border border-[var(--rule-subtle)] bg-canvas">
-            <img
-              src={leadImage.src}
-              alt={leadImage.alt}
-              loading="lazy"
-              decoding="async"
-              className="aspect-video w-full object-cover"
-            />
-            <figcaption className="border-t border-[var(--rule-subtle)] px-3.5 py-2 font-mono text-[11px] text-ink-secondary">
-              {leadImage.label}
-            </figcaption>
-          </figure>
+          portraitMode ? (
+            <figure className="overflow-hidden rounded-[var(--radius-sharp)] border border-[var(--rule-subtle)] bg-canvas">
+              <div className="flex justify-center bg-canvas px-4 py-4">
+                <div className="aspect-[9/16] max-h-[62vh] w-full max-w-[300px] overflow-hidden rounded-[var(--radius-sharp)] border border-[var(--rule-subtle)] bg-canvas">
+                  <img
+                    src={leadImage.src}
+                    alt={leadImage.alt}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-full w-full object-contain"
+                  />
+                </div>
+              </div>
+              <figcaption className="border-t border-[var(--rule-subtle)] px-3.5 py-2 font-mono text-[11px] text-ink-secondary">
+                {leadImage.label}
+              </figcaption>
+            </figure>
+          ) : (
+            <figure className="overflow-hidden rounded-[var(--radius-sharp)] border border-[var(--rule-subtle)] bg-canvas">
+              <img
+                src={leadImage.src}
+                alt={leadImage.alt}
+                loading="lazy"
+                decoding="async"
+                className="aspect-video w-full object-cover"
+              />
+              <figcaption className="border-t border-[var(--rule-subtle)] px-3.5 py-2 font-mono text-[11px] text-ink-secondary">
+                {leadImage.label}
+              </figcaption>
+            </figure>
+          )
         ) : null}
 
         <div
@@ -118,13 +140,25 @@ export function ProjectGallery({
                     aria-label={`Focus ${image.label}`}
                     className="block w-full cursor-pointer text-left"
                   >
-                    <img
-                      src={image.src}
-                      alt={image.alt}
-                      loading="lazy"
-                      decoding="async"
-                      className="aspect-video w-full object-cover transition-opacity hover:opacity-90"
-                    />
+                    {portraitMode ? (
+                      <div className="flex justify-center bg-canvas px-2 py-2">
+                        <img
+                          src={image.src}
+                          alt={image.alt}
+                          loading="lazy"
+                          decoding="async"
+                          className="aspect-[9/16] max-h-56 w-full object-contain transition-opacity hover:opacity-90"
+                        />
+                      </div>
+                    ) : (
+                      <img
+                        src={image.src}
+                        alt={image.alt}
+                        loading="lazy"
+                        decoding="async"
+                        className="aspect-video w-full object-cover transition-opacity hover:opacity-90"
+                      />
+                    )}
                   </button>
                 ) : (
                   <img
@@ -132,7 +166,11 @@ export function ProjectGallery({
                     alt={image.alt}
                     loading="lazy"
                     decoding="async"
-                    className="aspect-video w-full object-cover"
+                    className={
+                      portraitMode
+                        ? "aspect-[9/16] max-h-64 w-full bg-canvas object-contain p-2"
+                        : "aspect-video w-full object-cover"
+                    }
                   />
                 )}
                 <figcaption className="border-t border-[var(--rule-subtle)] px-3 py-2 font-mono text-[11px] text-ink-secondary">

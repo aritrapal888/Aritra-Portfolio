@@ -141,13 +141,43 @@ export const PROJECTS: Project[] = [
     contributionSummary:
       "Confirmed (partial): Responder-related fixes. Main SOS functionality was not implemented by Aritra Pal; full module breakdown awaiting confirmation.",
     media: {
-      images: createPlaceholderSlots("maitri", "maitri", [
-        "Responder Discovery Flow",
-        "Moving Geofence Map View",
-        "Active Incident Coordination",
-        "Trusted Circle & Privacy Controls",
-        "Dark / Light Compose Interface",
-      ]),
+      images: [
+        {
+          id: "maitri-img-1",
+          src: "/images/projects/maitri/responder.jpeg",
+          alt: "maitri — Responder screen showing volunteer application prompt, map with location radius circle, and nearby request toggles",
+          label: "Responder Discovery & Map View",
+          note: "Reference screenshot: arpan.runs-on.dev/maitri/responder.jpeg",
+        },
+        {
+          id: "maitri-img-2",
+          src: "/images/projects/maitri/alerts-dark.jpeg",
+          alt: "maitri — Dark-mode Responder request alerts checklist covering notifications, SOS alerts, lock-screen alert, battery, and background requests",
+          label: "Responder Request Alerts (Dark)",
+          note: "Reference screenshot: arpan.runs-on.dev/maitri/alerts-dark.jpeg",
+        },
+        {
+          id: "maitri-img-3",
+          src: "/images/projects/maitri/verification.jpeg",
+          alt: "maitri — Volunteer verification screen listing five required document uploads and consent checkbox",
+          label: "Volunteer Verification Flow",
+          note: "Reference screenshot: arpan.runs-on.dev/maitri/verification.jpeg",
+        },
+        {
+          id: "maitri-img-4",
+          src: "/images/projects/maitri/home-dark.jpeg",
+          alt: "maitri — Dark-mode Home screen featuring SOS Get help button, Share my trip, Check in, and trusted circle summary",
+          label: "Home & SOS Screen (Dark)",
+          note: "Reference screenshot: arpan.runs-on.dev/maitri/home-dark.jpeg",
+        },
+        {
+          id: "maitri-img-5",
+          src: "/images/projects/maitri/circle.jpeg",
+          alt: "maitri — Your circle screen with saved contacts, SOS alert toggles, Add contact, and import options",
+          label: "Trusted Circle & Contacts",
+          note: "Reference screenshot: arpan.runs-on.dev/maitri/circle.jpeg",
+        },
+      ],
       demoVideoLabel: "maitri Beta Walkthrough",
       demoVideoNote: "Demo video awaiting supply",
     },

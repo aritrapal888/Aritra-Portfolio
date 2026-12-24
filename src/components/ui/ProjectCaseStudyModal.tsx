@@ -234,6 +234,7 @@ export function ProjectCaseStudyModal({
                   images={project.media.images}
                   demoVideoLabel={project.media.demoVideoLabel}
                   demoVideoNote={project.media.demoVideoNote}
+                  portraitMode={project.id === "maitri"}
                 />
               </div>
             </div>
