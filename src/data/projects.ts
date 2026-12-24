@@ -351,13 +351,36 @@ export const PROJECTS: Project[] = [
     contributionSummary:
       "Awaiting confirmation — individual module ownership is not separated in the repository.",
     media: {
-      images: createPlaceholderSlots("funboard", "FUNBOARD", [
-        "Shared Collaborative Canvas",
-        "Room Creation & Invite Flow",
-        "Multi-User Live Cursors",
-        "Toolbar & Undo/Redo Controls",
-        "Board PNG Export View",
-      ]),
+      images: [
+        {
+          id: "funboard-img-1",
+          src: "/images/projects/funboard/funboard-landing.png",
+          alt: "FUNBOARD — Landing page with room creation and join-by-ID form, interactive preview canvas, and feature cards",
+          label: "Room Creation & Landing Page",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/Funboard (1)-DJSkZ7F0.png",
+        },
+        {
+          id: "funboard-img-2",
+          src: "/images/projects/funboard/funboard-collab-canvas.png",
+          alt: "FUNBOARD — Collaborative whiteboard session showing 2 online users, live collaborator cursor Artist 134, 4LOOPS artwork, drawing toolbar, and Export PNG button",
+          label: "Live Collaborative Canvas (2 Online)",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/Funboard (2)-CulrlQN9.png",
+        },
+        {
+          id: "funboard-img-3",
+          src: "/images/projects/funboard/funboard-canvas-layering.png",
+          alt: "FUNBOARD — Whiteboard session displaying 4LOOPS lettering enclosed in magenta arrow rectangle with highlighter fills and full drawing toolbar",
+          label: "Shapes, Arrows & Highlighter Layering",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/Funboard (3)-B9rk7Y6F.png",
+        },
+        {
+          id: "funboard-img-4",
+          src: "/images/projects/funboard/funboard-canvas-sketch.png",
+          alt: "FUNBOARD — Dotted grid whiteboard canvas showing initial 4LOOPS sketch with colored highlighter and dark inner strokes",
+          label: "Initial Freehand Canvas Sketch",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/Funboard (4)-BCfrd68v.png",
+        },
+      ],
     },
   },
   {
