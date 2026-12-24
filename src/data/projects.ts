@@ -159,21 +159,24 @@ export const PROJECTS: Project[] = [
     tier: "featured",
     category: "Data Science & NLP",
     shortDescription:
-      "Multi-round social data science and NLP project moving from SQL engagement audits to DistilBERT sentiment and YouTube social-signal analysis.",
+      "Collaborative data science and NLP workflow for the Aaruush Data Vortex A'26 challenge ('Rebuilding the Social Engine'), covering data cleaning, SQL engagement analysis, ML/DistilBERT modeling, and YouTube comment signals.",
     detailedOverview:
-      "Built for the Aaruush Data Vortex A'26 challenge ('Rebuilding the Social Engine'), progressing across structured SQL engagement queries, classical ML and transformer NLP classification, and public YouTube comment signal analysis.",
+      "Developed as a collaborative data science and programming workflow—rather than a standalone website or web application—for the Aaruush Data Vortex A'26 challenge ('Rebuilding the Social Engine'). Across multiple rounds, the workflow progresses from corrupted dataset cleaning, validation, and SQLite engagement queries to classical ML and DistilBERT NLP experiments, and finally YouTube comment analysis collected via YouTube Data API v3.",
     problemAndObjective:
-      "Analyze structured social-media metrics alongside unstructured public discussion to surface sentiment shifts, engagement spikes, topics, and entity mentions.",
+      "Clean and validate structured social-media datasets, investigate engagement patterns and user behaviour with SQL, evaluate NLP sentiment and topic classifiers, and analyse sentiment shifts, engagement spikes, and social signals in real-world public comments.",
     approachAndImplementation:
-      "Combined Python, Pandas, and SQLite for Round 1 engagement analysis, evaluated TF-IDF + Logistic Regression / SVM / Naive Bayes alongside DistilBERT for Round 2 classification, and collected public comments via YouTube Data API v3 in Round 3.",
+      "Implemented as Python scripts, SQL queries, and Jupyter notebooks: dataset cleaning, validation, and quality checks using Python and Pandas; SQL-based engagement analysis using SQLite; ML experiments comparing TF-IDF with Logistic Regression, SVM, and Naive Bayes alongside DistilBERT-based sentiment classification; and public YouTube comment collection and analysis via YouTube Data API v3.",
     technologies: [
       "Python",
       "Pandas",
       "SQLite",
       "SQL",
       "Scikit-learn",
-      "DistilBERT",
       "TF-IDF",
+      "Logistic Regression",
+      "SVM",
+      "Naive Bayes",
+      "DistilBERT",
       "YouTube Data API v3",
       "Jupyter Notebook",
     ],
@@ -183,17 +186,47 @@ export const PROJECTS: Project[] = [
     eventOrHackathon: "Aaruush Data Vortex A'26",
     repositoryUrl: "https://github.com/aritrapal888/Data-Vortex",
     status: "prototype",
-    contributionConfirmed: false,
+    contributionConfirmed: true,
     contributionSummary:
-      "Awaiting confirmation — individual tasks between team members are not separated in the repository.",
+      "Worked across the project's core data science workflow, including dataset cleaning, validation, SQL-based analysis, data visualisation, and machine learning/NLP experimentation.",
     media: {
-      images: createPlaceholderSlots("data-vortex", "Data Vortex A'26", [
-        "Platform Engagement Analysis",
-        "DistilBERT Confusion Matrix",
-        "Sentiment Timeline Over Time",
-        "Engagement Spike Detection",
-        "Topic & Entity Breakdown",
-      ]),
+      images: [
+        {
+          id: "data-vortex-img-1",
+          src: "/images/projects/data-vortex/platform-engagement.jpeg",
+          alt: "Data Vortex A'26 — E3 average engagement by platform table from SQLite analysis",
+          label: "SQL Platform Engagement Analysis (E3)",
+          note: "Source output from repository: platform_engagement.jpeg",
+        },
+        {
+          id: "data-vortex-img-2",
+          src: "/images/projects/data-vortex/sentiment-confusion-matrix.png",
+          alt: "Data Vortex A'26 — Sentiment classification confusion matrix for Logistic Regression",
+          label: "Sentiment Confusion Matrix (Logistic Regression)",
+          note: "Source output from repository: sentiment_confusion_matrix.png",
+        },
+        {
+          id: "data-vortex-img-3",
+          src: "/images/projects/data-vortex/topic-confusion-matrix.png",
+          alt: "Data Vortex A'26 — Final topic classification model confusion matrix",
+          label: "Final Topic Model Confusion Matrix",
+          note: "Source output from repository: round2/outputs/final_topic/topic_confusion_matrix.png",
+        },
+        {
+          id: "data-vortex-img-4",
+          src: "/images/projects/data-vortex/sentiment-timeline.png",
+          alt: "Data Vortex A'26 — Round 3 sentiment over time chart for collected YouTube comments",
+          label: "Round 3 — Sentiment Over Time",
+          note: "Source output from repository: sentiment_timeline.png",
+        },
+        {
+          id: "data-vortex-img-5",
+          src: "/images/projects/data-vortex/engagement-spikes.png",
+          alt: "Data Vortex A'26 — Round 3 engagement spikes bar chart for collected YouTube comments",
+          label: "Round 3 — Engagement Spikes",
+          note: "Source output from repository: engagement_spikes.png",
+        },
+      ],
     },
   },
   {
@@ -332,31 +365,31 @@ export const PROJECTS: Project[] = [
     tier: "additional",
     category: "Algorithms & CS",
     shortDescription:
-      "Python implementation of evolutionary search evolving random character populations toward a target phrase.",
+      "Individual terminal-based Python learning project demonstrating genetic algorithms through character-level string evolution toward a target phrase.",
     detailedOverview:
-      "Demonstrates core evolutionary optimization mechanics—random population initialization, character-level fitness scoring, parent selection, crossover, and random mutation—converging toward 'genetic algorithms are fascinating'.",
+      "A standalone terminal-based Python program (not a web application or AI chatbot) exploring how genetic algorithms evolve an initial random population of strings toward the target phrase 'genetic algorithms are fascinating' across repeated generations using only the Python standard library.",
     problemAndObjective:
-      "Explore how biological selection operators navigate a search space iteratively without hard-coded rules.",
+      "Demonstrate core evolutionary search mechanics—random population generation, character-level fitness evaluation, parent selection, crossover, and random mutation—until the exact target phrase is reached.",
     approachAndImplementation:
-      "Standalone Python script executing generational fitness evaluation and crossover/mutation loops on lowercase alphabetical and space characters.",
-    technologies: ["Python"],
+      "Implemented in genetic_algorithm.py using Python's built-in random and string modules (population size 200, mutation rate 0.01). Each generation scores individuals by matching character positions, constructs a fitness-proportionate mating pool for parent selection, performs random single-point crossover, applies character-level mutation, prints the generation's best candidate and fitness score, and stops when the target phrase is reached.",
+    technologies: ["Python", "random", "string"],
     attribution: "individual",
     repositoryUrl:
       "https://github.com/aritrapal888/genetic-algorithm-string-evolution",
     status: "learning",
     contributionConfirmed: true,
     contributionSummary:
-      "Confirmed: Individual repository written by Aritra Pal.",
+      "Confirmed: Individual Python algorithmic learning project written by Aritra Pal.",
     media: {
       images: createPlaceholderSlots(
         "genetic-algorithm",
         "Genetic Algorithm String Evolution",
         [
           "Initial Random Population Output",
-          "Generation Progression Log",
-          "Fitness Score Convergence",
-          "Crossover & Mutation Script",
-          "Target String Match Output",
+          "Generation Fitness Evaluation Loop",
+          "Parent Selection & Crossover Code",
+          "Mutation & Evolution Terminal Log",
+          "Target Phrase Reached Output",
         ]
       ),
     },
