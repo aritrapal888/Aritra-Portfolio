@@ -336,13 +336,43 @@ export const PROJECTS: Project[] = [
     contributionSummary:
       "Awaiting confirmation — individual module ownership is not separated in the repository.",
     media: {
-      images: createPlaceholderSlots("setu", "SETU", [
-        "Marketplace Landing & Discovery",
-        "Interactive Destination Map",
-        "Bilingual Festival Calendar",
-        "AI Travel Companion Chat",
-        "Vendor Portal & Listings",
-      ]),
+      images: [
+        {
+          id: "setu-img-1",
+          src: "/images/projects/setu/setu-landing.jpeg",
+          alt: "SETU — Landing hero page over temple backdrop with Explore Heritage Circuits and Cultural Calendar 2026 buttons",
+          label: "SETU Landing & Heritage Discovery",
+          note: "Reference screenshot: arpan.runs-on.dev/SETU2.jpeg",
+        },
+        {
+          id: "setu-img-2",
+          src: "/images/projects/setu/setu-marketplace.jpeg",
+          alt: "SETU — Book Bihar Tourism Offerings page with category filters and grid of bookable experience cards",
+          label: "Tourism Offerings Marketplace",
+          note: "Reference screenshot: arpan.runs-on.dev/SETU5.jpeg",
+        },
+        {
+          id: "setu-img-3",
+          src: "/images/projects/setu/setu-map-explorer.jpeg",
+          alt: "SETU — Bihar City Hub Explorer showing interactive Leaflet and OpenStreetMap map alongside city rating panel",
+          label: "Interactive City Hub Explorer Map",
+          note: "Reference screenshot: arpan.runs-on.dev/SETU6.jpeg",
+        },
+        {
+          id: "setu-img-4",
+          src: "/images/projects/setu/setu-cultural-calendar.jpeg",
+          alt: "SETU — Festivals & Events 2026 calendar view with Monthly/Full Year toggle, category filters, and event cards",
+          label: "Festivals & Events 2026 Calendar",
+          note: "Reference screenshot: arpan.runs-on.dev/SETU11.jpeg",
+        },
+        {
+          id: "setu-img-5",
+          src: "/images/projects/setu/setu-vendor-dashboard.jpeg",
+          alt: "SETU — Vendor portal dashboard showing sales metrics, active tourism offerings, and booking orders table",
+          label: "Vendor Portal Dashboard",
+          note: "Reference screenshot: arpan.runs-on.dev/SETU9.jpeg",
+        },
+      ],
     },
   },
   {
