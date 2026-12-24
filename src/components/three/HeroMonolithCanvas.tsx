@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef } from "react";
-import { Canvas, useFrame } from "@react-three/fiber";
+import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { Environment, Lightformer } from "@react-three/drei";
 import * as THREE from "three";
 
@@ -13,6 +13,11 @@ const TERRAIN_WIDTH = 22;
 const TERRAIN_DEPTH = 15;
 const SEG_X = 104;
 const SEG_Z = 66;
+
+const MOBILE_BREAKPOINT_PX = 768;
+const MOBILE_CAMERA_Z_MULTIPLIER = 1.16; // ~14% smaller apparent scale on mobile (<768px)
+const FOG_NEAR = 5.8;
+const FOG_FAR = 14.5;
 
 const LOW_VALLEY = new THREE.Color("#07080b");
 const MID_SLOPE = new THREE.Color("#262b36");
@@ -82,6 +87,14 @@ function TopographicCrystalStage({
   const crystalGroupRef = useRef<THREE.Group>(null);
   const innerCrystalRef = useRef<THREE.Mesh>(null);
   const terrainGroupRef = useRef<THREE.Group>(null);
+  const { size, camera } = useThree();
+  const isMobile = size.width < MOBILE_BREAKPOINT_PX;
+
+  useEffect(() => {
+    if (isMobile) {
+      camera.position.z = 5.85 * MOBILE_CAMERA_Z_MULTIPLIER;
+    }
+  }, [isMobile, camera]);
 
   const mineralGeo = useMemo(() => createMineralCrystalGeometry(), []);
   const cubeEdgesGeo = useMemo(
@@ -141,10 +154,11 @@ function TopographicCrystalStage({
       s < 0.5
         ? THREE.MathUtils.lerp(1.28, 0.58, s * 2)
         : THREE.MathUtils.lerp(0.58, 1.42, (s - 0.5) * 2) - py * 0.18;
-    const targetCamZ =
+    const baseCamZ =
       s < 0.55
         ? THREE.MathUtils.lerp(5.85, 3.9, s / 0.55)
         : THREE.MathUtils.lerp(3.9, 5.45, (s - 0.55) / 0.45);
+    const targetCamZ = isMobile ? baseCamZ * MOBILE_CAMERA_Z_MULTIPLIER : baseCamZ;
 
     state.camera.position.x = THREE.MathUtils.lerp(
       state.camera.position.x,
@@ -240,8 +254,11 @@ function TopographicCrystalStage({
     }
   });
 
+  const fogOffset = isMobile ? 5.85 * (MOBILE_CAMERA_Z_MULTIPLIER - 1) : 0;
+
   return (
     <group>
+      <fog attach="fog" args={["#09090b", FOG_NEAR + fogOffset, FOG_FAR + fogOffset]} />
       {/* Procedural zero-network studio cubemap for real glass & mineral reflections */}
       <Environment resolution={128} frames={1}>
         <Lightformer
@@ -406,7 +423,6 @@ export default function HeroMonolithCanvas({
       gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
       className="h-full w-full"
     >
-      <fog attach="fog" args={["#09090b", 5.8, 14.5]} />
       <TopographicCrystalStage
         pointerRef={pointerRef}
         scrollProgressRef={scrollProgressRef}
