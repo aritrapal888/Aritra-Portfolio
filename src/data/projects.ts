@@ -52,13 +52,43 @@ export const PROJECTS: Project[] = [
     contributionSummary:
       "Awaiting confirmation — individual module ownership is not separated in the repository.",
     media: {
-      images: createPlaceholderSlots("matchvision", "MatchVision", [
-        "Analytics Dashboard Overview",
-        "Player & Ball Tracking Frame",
-        "Pitch Heatmap & Tactical Shape",
-        "Pass Network & Possession View",
-        "Coach Report & Highlights Export",
-      ]),
+      images: [
+        {
+          id: "matchvision-img-1",
+          src: "/images/projects/matchvision/matchvision-overview.jpeg",
+          alt: "MatchVision — Analytics Dashboard Overview showing team possession, players tracked, distance analyzed, ball control bar, and coach report shortcut",
+          label: "Analytics Dashboard Overview",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/Matchvision 7-BjvFJNOp.jpeg",
+        },
+        {
+          id: "matchvision-img-2",
+          src: "/images/projects/matchvision/matchvision-tracking-video.jpeg",
+          alt: "MatchVision — Annotated match video showing tracked player IDs, speed and distance labels, camera movement readout, and live ball control overlay",
+          label: "Annotated Match Video Tracking",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/Matchvision 6-DvSSpq_Q.jpeg",
+        },
+        {
+          id: "matchvision-img-3",
+          src: "/images/projects/matchvision/matchvision-players.jpeg",
+          alt: "MatchVision — Players tab showing sortable per-player metrics table with distance, speed, time tracked, possession, and pass columns",
+          label: "Per-Player Metrics Table",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/Matchvision 5-C9PJwwK0.jpeg",
+        },
+        {
+          id: "matchvision-img-4",
+          src: "/images/projects/matchvision/matchvision-tactics.jpeg",
+          alt: "MatchVision — Tactics tab comparing Team 1 and Team 2 average width, depth, compactness radius, tactical coverage, and centroid",
+          label: "Tactical Shape Comparison",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/Matchvision 10-D_dHS00m.jpeg",
+        },
+        {
+          id: "matchvision-img-5",
+          src: "/images/projects/matchvision/matchvision-coach-report.jpeg",
+          alt: "MatchVision — Coach report tab showing match snapshot, key observations, passing section, and Print / Save Report button",
+          label: "Coach Report & Observations",
+          note: "Reference screenshot: arpan.runs-on.dev/assets/Matchvision 9-Civ1oYuw.jpeg",
+        },
+      ],
       demoVideoLabel: "MatchVision Pipeline Walkthrough",
       demoVideoNote: "Demo video awaiting supply",
     },
