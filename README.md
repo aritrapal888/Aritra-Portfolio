@@ -1,6 +1,6 @@
-<div align="center">
+ <div align="center">
 
-![Aritra Pal — Software Developer, AI Explorer, Creative Editor](./docs/readme-hero.svg)
+<img src="https://raw.githubusercontent.com/aritrapal888/Aritra-Portfolio/main/docs/readme-hero.svg" alt="Aritra Pal — Software Developer, AI Explorer, Creative Editor" width="100%">
 
 [![Live Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-E04F33?style=for-the-badge&logo=vercel&logoColor=white)](https://aritra-portfolio.vercel.app)
 [![GitHub](https://img.shields.io/badge/GITHUB-18181C?style=for-the-badge&logo=github&logoColor=F4F4F2)](https://github.com/aritrapal888)
@@ -28,15 +28,13 @@ Built with an architectural, editorial visual language, it brings together an im
 
 The interface draws from a dark studio aesthetic: obsidian backgrounds, restrained vermilion accents, and crisp ivory typography.
 
-<table>
-  <tr>
-    <td align="center"><img src="https://singlecolorimage.com/get/09090B/72x36" width="72" height="36" alt="Obsidian swatch"><br><code>#09090B</code><br>Obsidian</td>
-    <td align="center"><img src="https://singlecolorimage.com/get/111114/72x36" width="72" height="36" alt="Surface swatch"><br><code>#111114</code><br>Surface</td>
-    <td align="center"><img src="https://singlecolorimage.com/get/18181C/72x36" width="72" height="36" alt="Raised swatch"><br><code>#18181C</code><br>Raised</td>
-    <td align="center"><img src="https://singlecolorimage.com/get/E04F33/72x36" width="72" height="36" alt="Vermilion swatch"><br><code>#E04F33</code><br>Vermilion</td>
-    <td align="center"><img src="https://singlecolorimage.com/get/F4F4F2/72x36" width="72" height="36" alt="Ivory swatch"><br><code>#F4F4F2</code><br>Ivory</td>
-  </tr>
-</table>
+| Colour | Hex |
+|---|---|
+| Obsidian | `#09090B` |
+| Surface | `#111114` |
+| Raised | `#18181C` |
+| Vermilion | `#E04F33` |
+| Ivory | `#F4F4F2` |
 
 The visual rhythm moves between immersive dark sections and lighter editorial sections to balance atmosphere and readability.
 
@@ -115,7 +113,8 @@ Aritra-Portfolio/
 │   ├── models/cars/
 │   └── Aritra-Pal-Resume.pdf
 ├── docs/
-│   └── PROJECT_CONTEXT.md
+│   ├── PROJECT_CONTEXT.md
+│   └── readme-hero.svg
 ├── src/
 │   ├── components/
 │   │   ├── layout/
