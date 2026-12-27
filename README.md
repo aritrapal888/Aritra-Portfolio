@@ -19,21 +19,32 @@
   <strong> LINKEDIN</strong>
 </a>
 
-<br>
+<br><br>
 
-<img src="https://cdn.simpleicons.org/react/61DAFB" height="24" alt="React">
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/typescript/3178C6" height="24" alt="TypeScript">
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/vite/B7A4FF" height="24" alt="Vite">
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" height="24" alt="Tailwind CSS">
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/threedotjs/F4F4F2" height="24" alt="Three.js">
-
-<br>
-
-<sub>REACT 19 &nbsp; · &nbsp; TYPESCRIPT 7 &nbsp; · &nbsp; VITE 8 &nbsp; · &nbsp; TAILWIND CSS 4 &nbsp; · &nbsp; THREE.JS</sub>
+<table>
+<tr>
+<td align="center">
+<img src="https://cdn.simpleicons.org/react/61DAFB" height="26" alt="React"><br>
+<strong>React 19</strong>
+</td>
+<td align="center">
+<img src="https://cdn.simpleicons.org/typescript/3178C6" height="26" alt="TypeScript"><br>
+<strong>TypeScript 7</strong>
+</td>
+<td align="center">
+<img src="https://cdn.simpleicons.org/vite/B7A4FF" height="26" alt="Vite"><br>
+<strong>Vite 8</strong>
+</td>
+<td align="center">
+<img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" height="26" alt="Tailwind CSS"><br>
+<strong>Tailwind CSS 4</strong>
+</td>
+<td align="center">
+<img src="https://cdn.simpleicons.org/threedotjs/F4F4F2" height="26" alt="Three.js"><br>
+<strong>Three.js</strong>
+</td>
+</tr>
+</table>
 
 </div>
 
