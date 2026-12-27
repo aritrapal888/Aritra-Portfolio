@@ -15,21 +15,21 @@
 </a>
 &nbsp;&nbsp; · &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/">
-  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="18" height="18" alt="LinkedIn">
+  <img src="https://img.icons8.com/color/48/linkedin.png" width="18" height="18" alt="LinkedIn">
   <strong> LINKEDIN</strong>
 </a>
 
-<br><br>
+<br>
 
-<img src="https://cdn.simpleicons.org/react/61DAFB" height="26" alt="React">
+<img src="https://cdn.simpleicons.org/react/61DAFB" height="24" alt="React">
 &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/typescript/3178C6" height="26" alt="TypeScript">
+<img src="https://cdn.simpleicons.org/typescript/3178C6" height="24" alt="TypeScript">
 &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/vite/B7A4FF" height="26" alt="Vite">
+<img src="https://cdn.simpleicons.org/vite/B7A4FF" height="24" alt="Vite">
 &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" height="26" alt="Tailwind CSS">
+<img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" height="24" alt="Tailwind CSS">
 &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/threedotjs/F4F4F2" height="26" alt="Three.js">
+<img src="https://cdn.simpleicons.org/threedotjs/F4F4F2" height="24" alt="Three.js">
 
 <br>
 
