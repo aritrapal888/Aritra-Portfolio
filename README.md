@@ -1,16 +1,22 @@
- <div align="center">
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/aritrapal888/Aritra-Portfolio/main/docs/readme-hero.svg" alt="Aritra Pal — Software Developer, AI Explorer, Creative Editor" width="100%">
 
-[![Live Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-E04F33?style=for-the-badge&logo=vercel&logoColor=white)](https://aritra-portfolio.vercel.app)
-[![GitHub](https://img.shields.io/badge/GITHUB-18181C?style=for-the-badge&logo=github&logoColor=F4F4F2)](https://github.com/aritrapal888)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-18181C?style=for-the-badge&logo=linkedin&logoColor=F4F4F2)](https://www.linkedin.com/in/aritra-pal-a30b9b369/)
+<br>
 
-![React 19](https://img.shields.io/badge/React-19-09090B?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript 7](https://img.shields.io/badge/TypeScript-7-09090B?style=flat-square&logo=typescript&logoColor=3178C6)
-![Vite 8](https://img.shields.io/badge/Vite-8-09090B?style=flat-square&logo=vite&logoColor=B7A4FF)
-![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-09090B?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-![Three.js](https://img.shields.io/badge/Three.js-3D-09090B?style=flat-square&logo=threedotjs&logoColor=F4F4F2)
+<a href="https://aritra-portfolio.vercel.app"><strong>↗ EXPLORE PORTFOLIO</strong></a>
+&nbsp; · &nbsp;
+<a href="https://github.com/aritrapal888"><strong>GITHUB</strong></a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/"><strong>LINKEDIN</strong></a>
+
+<br><br>
+
+<code>REACT 19</code>
+&nbsp; <code>TYPESCRIPT 7</code>
+&nbsp; <code>VITE 8</code>
+&nbsp; <code>TAILWIND CSS 4</code>
+&nbsp; <code>THREE.JS</code>
 
 </div>
 
