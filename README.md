@@ -4,19 +4,36 @@
 
 <br>
 
-<a href="https://aritra-portfolio.vercel.app"><strong>↗ EXPLORE PORTFOLIO</strong></a>
-&nbsp; · &nbsp;
-<a href="https://github.com/aritrapal888"><strong>GITHUB</strong></a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/"><strong>LINKEDIN</strong></a>
+<a href="https://aritra-portfolio.vercel.app">
+  <img src="https://cdn.simpleicons.org/vercel/F4F4F2" width="18" height="18" alt="Vercel">
+  <strong> EXPLORE PORTFOLIO</strong>
+</a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://github.com/aritrapal888">
+  <img src="https://cdn.simpleicons.org/github/F4F4F2" width="18" height="18" alt="GitHub">
+  <strong> GITHUB</strong>
+</a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/aritra-pal-a30b9b369/">
+  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="18" height="18" alt="LinkedIn">
+  <strong> LINKEDIN</strong>
+</a>
 
 <br><br>
 
-<code>REACT 19</code>
-&nbsp; <code>TYPESCRIPT 7</code>
-&nbsp; <code>VITE 8</code>
-&nbsp; <code>TAILWIND CSS 4</code>
-&nbsp; <code>THREE.JS</code>
+<img src="https://cdn.simpleicons.org/react/61DAFB" height="26" alt="React">
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/typescript/3178C6" height="26" alt="TypeScript">
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/vite/B7A4FF" height="26" alt="Vite">
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" height="26" alt="Tailwind CSS">
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/threedotjs/F4F4F2" height="26" alt="Three.js">
+
+<br>
+
+<sub>REACT 19 &nbsp; · &nbsp; TYPESCRIPT 7 &nbsp; · &nbsp; VITE 8 &nbsp; · &nbsp; TAILWIND CSS 4 &nbsp; · &nbsp; THREE.JS</sub>
 
 </div>
 
