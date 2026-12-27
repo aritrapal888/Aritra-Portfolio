@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/readme-hero.svg" alt="Aritra Pal — Software Developer, AI Explorer, Creative Editor" width="100%">
+![Aritra Pal — Software Developer, AI Explorer, Creative Editor](./docs/readme-hero.svg)
 
 [![Live Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-E04F33?style=for-the-badge&logo=vercel&logoColor=white)](https://aritra-portfolio.vercel.app)
 [![GitHub](https://img.shields.io/badge/GITHUB-18181C?style=for-the-badge&logo=github&logoColor=F4F4F2)](https://github.com/aritrapal888)
